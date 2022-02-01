@@ -17,9 +17,9 @@
 
 ## 4. Survey Responses
 * Logged in users can post answers to survey questions.
-* Logged in users view their answers to survey questions. 
+* Logged in users can view their answers to survey questions. 
 * Logged in users can update/change their answers to survey questions. 
-* Logged in users can delete their answers to survey questions. 
+* Logged in users can delete their answers to a survey. 
 
 ## 5. User Matches
 * Logged in users are able to view their matches based on compatibility from survey answers. 
