@@ -34,9 +34,9 @@ As a logged in user that's created a profile, I want to be able to select a surv
 * **Creating Responses:** I want to be able to answer questions to a survey with a numerical answer between 1-10 and submit them in a form.
   * Once I answer 3 surveys, I can then go see a list of my top matches.
 * **Viewing Responses:** Once I respond to a survey, I can go back to that survey page and view my responses.
-  * When I update my survey response, it may also cause my top matches to update.
+  * When I create survey responses, it may cause my top matches to update.
 * **Updating Responses:** On the page with my survey results, I should also be able to update my responses.
-  * 
+  * When I update my survey response, it may cause my top matches to update.
 * **Deleting Responses:** On the page with my survey results, I should be able to delete my responses. 
   * Once I click a button to delete my responses, I should get sent back to the survey results and 
 
