@@ -22,13 +22,11 @@
 * Logged in users can delete their answers to survey questions. 
 
 ## 5. User Matches
-* Logged in users are able to view their matches. 
+* Logged in users are able to view their matches based on compatibility from survey answers. 
 * Logged in users are able to decline/delete their matches. 
 
-## 6. User Preferences 
-* Logged in users can set their preferences in a partner. 
-* Logged in users can update their preferences. 
-* Logged in users can delete their preferences. 
+## 6. Search Users 
+* Logged in users can search other users. 
 
 ## 7. Production README 
 * Brief explanation of our app and what it does. 
@@ -38,5 +36,9 @@
 * Discussion of challenges faced by team. 
 
 ## 8. Bonus Features
-* Logged in users can create, edit, and delete their own surveys. 
-* Search responses to questions. 
+###  User Preferences 
+* Logged in users can set, update, and delete their preferences. 
+
+###  User-Made Surveys 
+* Logged in users can create, edit, and delete their own surveys.
+
