@@ -101,3 +101,6 @@ DB diagram link: [here]
 
 -   userId references `Users` table
 -   questionId references `Questions` table
+
+
+[here]: https://dbdiagram.io/d/61f868e985022f4ee51c0fce
