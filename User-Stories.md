@@ -47,4 +47,4 @@ As a logged in user that's created a profile, I want to be able to select a surv
   * If I update my survey responses or submit a new survey response, my matches compatibility with other users automatically get updated.
 
 ## Match Search
-** I want to be able to search users in my match list based off of name. That way, I can see how like-minded I am with my friends.
+* I want to be able to search users in my match list based off of name. That way, I can see how like-minded I am with my friends.
