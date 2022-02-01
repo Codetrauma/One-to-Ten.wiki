@@ -38,7 +38,7 @@ As a logged in user that's created a profile, I want to be able to select a surv
 * **Updating Responses:** On the page with my survey results, I should also be able to update my responses.
   * When I update my survey response, it may cause my top matches to update.
 * **Deleting Responses:** On the page with my survey results, I should be able to delete my responses. 
-  * Once I click a button to delete my responses, I should get sent back to the survey results and 
+  * Once I click a button to delete my responses, I should get sent back to the survey results and see that the survey list has been updated to show that no response exists for that given survey.
 
 ## User Matches
 * **Creating Matches:** As a logged in user, once I create my user profile and have a minimum of 3 surveys answered, I automatically start getting assigned matches.
