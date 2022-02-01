@@ -10,5 +10,9 @@
 ## 2. Hosting on Heroku
 
 ## 3. Survey Responses
+*Logged in users can post answers to survey questions.
+*Logged in users view their answers to survey questions. 
+*Logged in users can update/change their answers to survey questions. 
+*Logged in users can delete their answers to survey questions. 
 
 ## 4. User Matches
