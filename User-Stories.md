@@ -25,5 +25,13 @@
   * There should be a link in my user profile that will take me to a form for editing my information.
 
 ## Survey Responses
+* **Creating Responses:**
+* **Viewing Responses:**
+* **Updating Responses:**
+* **Deleting Responses:**
 
 ## User Matches
+* **Creating Matches:**
+* **Viewing Matches:**
+* **Updating Matches:**
+* **Deleting Matches:**
