@@ -2,10 +2,6 @@
 
 DB diagram link: [here]
 
-# **Database Schema**
-
-DB diagram link: [here]
-
 ## `Roles`
 
 | column name | data type | details               |
