@@ -16,3 +16,9 @@
 * Logged in users can delete their answers to survey questions. 
 
 ## 4. User Matches
+
+## 5. User Profiles 
+* Logged in users can create their profiles with their information. 
+* Logged in users can view their profiles as well as profiles of other users. 
+* Logged in users can update their profile information. 
+* Logged in users can delete their profile if they no longer wish to have one. 
