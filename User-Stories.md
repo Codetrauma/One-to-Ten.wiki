@@ -18,8 +18,9 @@
 * **Authenticated Users**: If I am already authenticated and logged in, if I navigate to the root of the site, I will automatically get redirected to my dashboard. If I am not authenticated already and try to access any parts of the site that are restricted to logged in users, I will be redirected to a page that asks me to log in or sign up.
 
 ## User Profiles
-* **Creating Profiles**: As a newly registered user that has just logged in in, I want to be able to fill in my profile with information about myself and the social accounts through which my matches can reach out to me at. I should not be able to move forward with responding to surveys or finding matches if I don't have some basic info already.
-* **Viewing Profiles**: As a logged in user, I want to be able to view my profile information on a dashboard-like page.
+* **Creating Profiles**: As a newly registered user that has just logged in in, I want to be able to fill in my profile with information about myself and the social accounts through which my matches can reach out to me at. 
+  * I should not be able to move forward with responding to surveys or finding matches if I don't have some basic info already.
+* **Viewing Profiles**: As a logged in user, I want to be able to view my current profile information on a dashboard page.
 * **Updating Profiles:** As a logged in user, I want to be able to update my profile if I need to make any changes.
   * There should be a link in my user profile that will take me to a form for editing my information.
 
