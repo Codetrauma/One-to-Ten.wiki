@@ -26,7 +26,7 @@ Routes that return an HTML page that the user can interact with
 
 [OkCupid]: https://okcupid.com
 
-[Feature List]: https://github.com/JTannerShaw/One-to-Ten/wiki/MVP-Feature-List
+[Feature List]: https://github.com/JTannerShaw/One-to-Ten/wiki/Feature-List
 
 [User Stories and Acceptance Criteria]: https://github.com/JTannerShaw/One-to-Ten/wiki/User-Stories
 
