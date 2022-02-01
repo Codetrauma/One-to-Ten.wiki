@@ -2,68 +2,70 @@
 
 DB diagram link: [here]
 
-## `Roles`
-
-| column name | data type | details               |
-| ----------- | --------- | --------------------- |
-| id          | integer   | not null, primary key |
-| role        | string    | not null, unique      |
-
-## `UserRoles`
-
-| column name | data type | details          |
-| ----------- | --------- | ---------------- |
-| userId      | integer   | not null, unique |
-| roleId      | integer   | not null         |
-
--   userId references `Users` table
--   roleId references `Roles` table
-
 ## `Users`
 
 | column name    | data type  | details               |
 | -------------- | ---------- | --------------------- | 
 | id             | integer    | not null, primary key |     
-| userName       | string(50) | not null, unique      |     
-| hashedPassword | string     | not null              |     
-| email          | string     | not null, unique      |     
+| username       | string(50) | not null, unique      |     
+| hashed_password | string     | not null              |     
+| email          | string     | not null, unique      |
+| gender         | string     | not null              |   
+| dob         | date     | not null              |
+| latitude        | numeric     | not null              |   
+| longitude        | numeric     | not null              |    
 
-## `Statuses`
 
-| column name | data type | details               |
-| ----------- | --------- | --------------------- |
-| id          | integer   | not null, primary key |
-| status      | string    | not null, unique      |
 
-## `Matches`
-
-| column name     | data type | details               |
-| --------------- | --------- | --------------------- |
-| id              | integer   | not null, primary key |
-| statusId        | string    | not null, unique      |
-| infoRequesterId | integer   | not null, primary key |
-| infoDonorId     | integer   | not null, primary key |
-
--   infoRequesterId references `Users` table
--   infoDonorId references `Users` table
--   statusId references `Status` table
 
 ## `Profiles`
 
 | column name  | data type | details               |
 | ------------ | --------- | --------------------- |
 | id           | integer   | not null, primary key |
-| location     | string    |                       |
 | biography    | string    |                       |
-| imageUrl     | string    |                       |
-| instagramUrl | string    |                       |
-| snapchatUrl  | string    |                       |
-| tiktokUrl    | string    |                       |
-| twitterUrl   | string    |                       |
-| githubUrl    | string    |                       |
-| userId       | integer   | not null, unique      |
+| facebook_url | string    |                       |
+| instagram_url | string    |                       |
+| snapchat_url  | string    |                       |
+| tiktok_url    | string    |                       |
+| twitter_url   | string    |                       |
+| github_url    | string    |                       |
+| user_id       | integer   | not null, unique      |
 
--   userId references `Users` table
+-   user_id references `Users` table
+
+
+
+
+## `Preferences`
+
+| column name  | data type | details               |
+| ------------ | --------- | --------------------- |
+| id           | integer   | not null, primary key |
+| prefers_men    | boolean    |                       |
+| prefers_women    | boolean    |                       |
+| prefers_nonbinary    | boolean    |                       |
+| max_distance | string    |            not null           |
+| min_age | string    |         not null              |
+| max_age | string    | not null                      |
+| user_id       | integer   | not null, unique      |
+
+-   user_id references `Users` table
+
+
+
+## `Matches`
+
+| column name     | data type | details               |
+| --------------- | --------- | --------------------- |
+| id              | integer   | not null, primary key |
+| compatibility_score | numeric | not null |
+| user_1_id | integer   | not null |
+| user_2_id | integer   | not null |
+
+-   user_1_id references `Users` table
+-   user_2_id references `Users` table
+
 
 ## `Surveys`
 
@@ -71,9 +73,10 @@ DB diagram link: [here]
 | ----------- | --------- | --------------------- |
 | id          | integer   | not null, primary key |
 | name        | string    | not null, unique      |
-| authorId    | string    | not null, unique      |
+| author_id    | string    | not null, unique      |
 
--   authorId references `Users` table
+-   author_id references `Users` table
+
 
 ## `Questions`
 
@@ -82,21 +85,35 @@ DB diagram link: [here]
 | id          | integer   | not null, primary key |
 | order       | integer   | not null              |
 | text        | string    | not null              |
-| surveyId    | integer   | not null              |
+| one_label | string | not null|
+|ten_label | string | not null|
+| survey_id    | integer   | not null              |
 
--   surveyId references `Surveys` table
+-   survey_id references `Surveys` table
 
 ## `Responses`
 
 | column name | data type | details               |
 | ----------- | --------- | --------------------- |
 | id          | integer   | not null, primary key |
-| value       | numeric   | not null, unique      |
-| userId      | integer   | not null              |
-| questionId  | integer   | not null              |
+| response       | numeric   | not null, unique      |
+| user_id      | integer   | not null              |
+| question_id  | integer   | not null              |
 
--   userId references `Users` table
--   questionId references `Questions` table
+-   user_id references `Users` table
+-   question_id references `Questions` table
+
+## `SurveyResponses`
+
+| column name | data type | details               |
+| ----------- | --------- | --------------------- |
+| id          | integer   | not null, primary key |
+| user_id      | integer   | not null              |
+| survey_id  | integer   | not null              |
+
+-   user_id references `Users` table
+-   survey_id references `Surveys` table
+
 
 
 [here]: https://dbdiagram.io/d/61f868e985022f4ee51c0fce
