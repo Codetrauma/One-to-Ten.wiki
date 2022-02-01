@@ -1,4 +1,7 @@
-# **Database Schema**
+ **Database Schema**
+
+
+![One-To-Ten Database Schema](https://i.ibb.co/6Yjxj5j/One-to-Ten-1.png)
 
 DB diagram link: [here]
 
@@ -80,6 +83,17 @@ DB diagram link: [here]
 | survey_id   | integer   | not null              |
 
 -   survey_id references `Surveys` table
+
+## `QuestionStats`
+
+| column name    | data type | details               |
+| -------------- | --------- | --------------------- |
+| id             | integer   | not null, primary key |
+| response_count | integer   | not null              |
+| average        | numeric   | not null              |
+| question_id    | integer   | not null              |
+
+-   question_id references `Questions` table
 
 ## `QuestionResponses`
 
