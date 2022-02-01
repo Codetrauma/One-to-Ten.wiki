@@ -25,12 +25,12 @@ DB diagram link: [here]
 
 ## `Users`
 
-| column name    | data type  | details               |     |
-| -------------- | ---------- | --------------------- | --- |
-| id             | integer    | not null, primary key |     |
-| userName       | string(50) | not null, unique      |     |
-| hashedPassword | string     | not null              |     |
-| email          | string     | not null, unique      |     |
+| column name    | data type  | details               |
+| -------------- | ---------- | --------------------- | 
+| id             | integer    | not null, primary key |     
+| userName       | string(50) | not null, unique      |     
+| hashedPassword | string     | not null              |     
+| email          | string     | not null, unique      |     
 
 ## `Statuses`
 
@@ -57,8 +57,6 @@ DB diagram link: [here]
 | column name  | data type | details               |
 | ------------ | --------- | --------------------- |
 | id           | integer   | not null, primary key |
-| location     | string    |                       |
-| biography    | string    |                       |
 | location     | string    |                       |
 | biography    | string    |                       |
 | imageUrl     | string    |                       |
