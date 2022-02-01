@@ -1,22 +1,21 @@
- **Database Schema**
+**Database Schema**
 
-
-![One-To-Ten Database Schema](https://i.ibb.co/6Yjxj5j/One-to-Ten-1.png)
+![One-To-Ten Database Schema](https://i.ibb.co/x6THfRd/One-to-Ten-2.png)
 
 DB diagram link: [here]
 
 ## `Users`
 
-| column name     | data type | details               |
-| --------------- | --------- | --------------------- |
-| id              | integer   | not null, primary key |
-| username        | string    | not null, unique      |
-| hashed_password | string    | not null              |
-| email           | string    | not null, unique      |
-| gender          | string    | not null              |
-| dob             | date      | not null              |
-| latitude        | numeric   | not null              |
-| longitude       | numeric   | not null              |
+| column name        | data type | details               |
+| ------------------ | --------- | --------------------- |
+| id                 | integer   | not null, primary key |
+| username           | string    | not null, unique      |
+| hashed_password    | string    | not null              |
+| email              | string    | not null, unique      |
+| gender             | string    | not null              |
+| dob                | date      | not null              |
+| city               | string    | not null              |
+| state_abbreviation | string    | not null              |
 
 ## `Profiles`
 
