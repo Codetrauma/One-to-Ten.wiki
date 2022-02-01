@@ -36,9 +36,9 @@
 * Discussion of challenges faced by team. 
 
 ## 8. Bonus Features
-###  User Preferences 
+User Preferences 
 * Logged in users can set, update, and delete their preferences. 
 
-###  User-Made Surveys 
+User-Made Surveys 
 * Logged in users can create, edit, and delete their own surveys.
 
