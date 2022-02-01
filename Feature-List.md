@@ -26,7 +26,7 @@
 * Logged in users are able to decline/delete their matches. 
 
 ## 6. Search Users 
-* Logged in users can search other users. 
+* Logged in users can search other users and view their answers to survey questions. 
 
 ## 7. Production README 
 * Brief explanation of our app and what it does. 
