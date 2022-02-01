@@ -42,7 +42,7 @@ As a logged in user that's created a profile, I want to be able to select a surv
 
 ## User Matches
 * **Creating Matches:** As a logged in user, once I create my user profile and have a minimum of 3 surveys answered, I automatically start getting assigned matches.
-* **Viewing Matches:** Once I get assigned matches, I can view my matches
+* **Viewing Matches:** Once I get assigned matches, I can view my matches. The match list will display the user's name and their location (city, state).
 * **Updating Matches:** My matches get updated based on my survey results compared to other users' survey results.
   * If I update my survey responses or submit a new survey response, my matches compatibility with other users automatically get updated.
 
