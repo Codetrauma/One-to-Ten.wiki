@@ -24,6 +24,10 @@ accessing the database from the backend
 
 Routes that return an HTML page that the user can interact with
 
+## [Redux State Sample]
+
+An example of how state is stored on the front end.
+
 [OkCupid]: https://okcupid.com
 
 [Feature List]: https://github.com/JTannerShaw/One-to-Ten/wiki/Feature-List
@@ -35,3 +39,5 @@ Routes that return an HTML page that the user can interact with
 [Frontend Routes]: https://github.com/JTannerShaw/One-to-Ten/wiki/Frontend-Routes
 
 [API Documentation]: https://github.com/JTannerShaw/One-to-Ten/wiki/API-Documentation
+
+[Redux State Sample]: https://github.com/JTannerShaw/One-to-Ten/wiki/Redux-State-Sample
