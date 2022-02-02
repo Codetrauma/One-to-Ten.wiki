@@ -24,7 +24,7 @@ DB diagram link: [here]
 | dob                | date      | not null              |
 | city               | string    | not null              |
 | state_abbreviation | string    | not null              |
-| genderId           | string    | not null              |
+| gender_id          | integer   | not null              |
 
 -   gender_id references `Genders` table
 
@@ -41,7 +41,7 @@ DB diagram link: [here]
 | country     | string    | not null              |
 | latitude    | date      | not null              |
 | longitude   | string    | not null              |
-| user_id     | string    | not null, unique      |
+| user_id     | integer   | not null, unique      |
 
 -   user_id references `Users` table
 
@@ -105,7 +105,7 @@ DB diagram link: [here]
 | column name | data type | details               |
 | ----------- | --------- | --------------------- |
 | id          | integer   | not null, primary key |
-| order       | integer   | not null              |
+| weight      | integer   | not null              |
 | text        | string    | not null, unique      |
 | one_label   | string    | not null              |
 | ten_label   | string    | not null              |
