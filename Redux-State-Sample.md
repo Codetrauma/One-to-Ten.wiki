@@ -16,7 +16,7 @@
                 "last_name": "User",
                 "email": "test@test.com",
                 "gender": "Nonbinary",
-                "dob": "01/01/01",
+                "dob": "01/01/2001",
             },
 
         },
