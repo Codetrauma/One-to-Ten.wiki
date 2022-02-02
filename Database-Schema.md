@@ -4,18 +4,47 @@
 
 DB diagram link: [here]
 
+## `Genders`
+
+| column name        | data type | details               |
+| ------------------ | --------- | --------------------- |
+| id                 | integer   | not null, primary key |
+| gender             | string    | not null, unique      |
+
+
 ## `Users`
 
 | column name        | data type | details               |
 | ------------------ | --------- | --------------------- |
 | id                 | integer   | not null, primary key |
-| username           | string    | not null, unique      |
-| hashed_password    | string    | not null              |
 | email              | string    | not null, unique      |
-| gender             | string    | not null              |
+| first_name         | string    | not null              |
+| last_name          | string    | not null              |
+| hashed_password    | string    | not null              |
 | dob                | date      | not null              |
 | city               | string    | not null              |
 | state_abbreviation | string    | not null              |
+| genderId           | string    | not null              |
+
+-   gender_id references `Genders` table
+
+
+
+## `UserLocations`
+
+| column name | data type | details               |
+| ----------- | --------- | --------------------- |
+| id          | integer   | not null, primary key |
+| postal_code | string    | not null              |
+| city        | string    | not null              |
+| state       | string    |                       |
+| country     | string    | not null              |
+| latitude    | date      | not null              |
+| longitude   | string    | not null              |
+| user_id     | string    | not null, unique      |
+
+-   user_id references `Users` table
+
 
 ## `Profiles`
 
@@ -23,15 +52,16 @@ DB diagram link: [here]
 | ------------- | --------- | --------------------- |
 | id            | integer   | not null, primary key |
 | biography     | string    |                       |
-| facebook_url  | string    |                       |
-| instagram_url | string    |                       |
-| snapchat_url  | string    |                       |
-| tiktok_url    | string    |                       |
-| twitter_url   | string    |                       |
-| github_url    | string    |                       |
+| facebook      | string    |                       |
+| instagram     | string    |                       |
+| snapchat      | string    |                       |
+| tiktok        | string    |                       |
+| twitter       | string    |                       |
+| github        | string    |                       |
 | user_id       | integer   | not null, unique      |
 
 -   user_id references `Users` table
+
 
 ## `Preferences`
 
