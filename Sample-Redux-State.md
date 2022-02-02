@@ -9,7 +9,6 @@
                 "email": "demo@demo.com",
                 "gender": "Woman",
                 "dob": "01/02/2000",
-                "zip": "10021"
             },
             2: {
                 "id": 2,
@@ -18,7 +17,6 @@
                 "email": "link@link.com",
                 "gender": "Nonbinary",
                 "dob": "01/01/01",
-                "zip": "90021"
             },
 
         },
