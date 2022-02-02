@@ -56,7 +56,11 @@ DELETE /api/surveys/:surveyId/users/:userId
 
 ## /questions
 
-Users can get questions and check if a specific user has responded to that question. Users can also get and update the stats of a question based on the question responses. Users cannot delete individual question responses directly and must delete the entire survey response if they would like to do so. These routes utilize the Questions, Question Responses, Question Stats, and Users tables.
+Users can get questions and check if a specific user has responded to that question. Users can also get and update the stats of a question based on the question responses. 
+
+Note that users cannot delete individual question responses directly and must delete the entire survey response if they would like to do so.
+
+These routes utilize the Questions, Question Responses, Question Stats, and Users tables.
 
 ```
 GET /api/questions
