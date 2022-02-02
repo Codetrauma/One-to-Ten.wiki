@@ -51,7 +51,7 @@ DB diagram link: [here]
 | column name   | data type | details               |
 | ------------- | --------- | --------------------- |
 | id            | integer   | not null, primary key |
-| biography     | string    |                       |
+| biography     | string    | not null              |
 | facebook      | string    |                       |
 | instagram     | string    |                       |
 | snapchat      | string    |                       |
