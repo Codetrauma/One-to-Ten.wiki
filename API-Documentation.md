@@ -4,7 +4,9 @@ This web app uses the following API routes
 
 ## /users
 
-Users can register and get authenticated. These routes utilize the Users table.
+Users can register and get authenticated. 
+
+These routes utilize the Users table.
 
 ```
 GET /api/users
@@ -13,7 +15,9 @@ POST /api/users
 
 ## /profiles
 
-Users can create and update their profiles to profile more information about themselves. These routes utilize the Profiles table.
+Users can create and update their profiles to profile more information about themselves. 
+
+These routes utilize the Profiles table.
 
 ```
 GET /api/profiles
@@ -25,7 +29,9 @@ DELETE /api/profiles/users/:userId
 
 ## /matches
 
-Matches can be created between users and users can also get their matches. Matches can be updated and deleted based on a user's response to survey questions. These routes utilize the Users and Matches tables.
+Matches can be created between users and users can also get their matches. Matches can be updated and deleted based on a user's response to survey questions. 
+
+These routes utilize the Users and Matches tables.
 
 ```
 GET /api/matches
@@ -37,7 +43,9 @@ DELETE /api/matches/users/:userId
 
 ## /genders
 
-Users can choose from a pre-defined selection of gender options when they register. This route utilizes the Genders table.
+Users can choose from a pre-defined selection of gender options when they register. 
+
+This route utilizes the Genders table.
 
 ```
 GET /api/genders
@@ -45,7 +53,9 @@ GET /api/genders
 
 ## /surveys
 
-Users can get surveys, get the questions associated with that survey, and check if a specific user has responded to that survey. Users can delete their responses to a survey based on the survey id. These routes utilize the Users, Surveys, Questions, Survey Responses, and Question Responses tables.
+Users can get surveys, get the questions associated with that survey, and check if a specific user has responded to that survey. Users can delete their responses to a survey based on the survey id. 
+
+These routes utilize the Users, Surveys, Questions, Survey Responses, and Question Responses tables.
 
 ```
 GET /api/surveys
