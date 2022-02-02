@@ -11,6 +11,9 @@ These routes utilize the Users table.
 ```
 GET /api/users
 POST /api/users
+GET /api/users/:userId/profile **
+GET /api/users/:userId/matches
+DELETE /api/users/:userID/matches
 ```
 
 ## /profiles
@@ -23,8 +26,8 @@ These routes utilize the Profiles table.
 GET /api/profiles
 GET /api/profiles/users/:userId
 POST /api/profiles/
-UPDATE /api/profiles/users/:userId
-DELETE /api/profiles/users/:userId
+UPDATE /api/profiles/:profileId/users/:userId
+DELETE /api/profiles/:profileId/users/:userId
 ```
 
 ## /matches
@@ -35,10 +38,9 @@ These routes utilize the Users and Matches tables.
 
 ```
 GET /api/matches
-GET /api/matches/users/:userId
 POST /api/matches
-UPDATE /api/matches/users/:userId
-DELETE /api/matches/users/:userId
+UPDATE /api/matches/:matchId
+DELETE /api/matches/:matchId
 ```
 
 ## /genders
@@ -75,6 +77,7 @@ These routes utilize the Questions, Question Responses, Question Stats, and User
 ```
 GET /api/questions
 GET /api/questions/:questionId/users/:userId
+GET /api/questions/:questionId/users/
 GET /api/questions/:questionId/stats/
 UPDATE /api/questions/:questionId/stats
 ```
