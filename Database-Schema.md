@@ -95,7 +95,7 @@ DB diagram link: [here]
 -   survey_id references `Surveys` table
 
 
-### `Bonus Models`
+# `Bonus Models`
 
 
 ## `UserLocations`
