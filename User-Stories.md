@@ -18,14 +18,14 @@
 
 * **Authenticated Users**: If I am already authenticated and logged in, if I navigate to the root of the site, I will automatically get redirected to my dashboard. If I am not authenticated already and try to access any parts of the site that are restricted to logged in users, I will be redirected to a page that asks me to log in or sign up.
 
-## User Profiles
-* **Creating Profiles**: As a newly registered user that has just logged in in, I want to be able to fill in my profile with information about myself, the social accounts through which my matches can reach out to me at. 
+## User Accounts
+* **Creating Accounts**: As a newly registered user that has just logged in in, I want to be able to fill in my profile with information about myself, the social accounts through which my matches can reach out to me at. 
   * This way, I can share my info with my like-minded matches and have a way to get in touch with them.
-* **Viewing Profiles**: Once I'm logged in, I want to be able to view my current profile information on a dashboard page.
+* **Viewing Account Info**: Once I'm logged in, I want to be able to view my current profile information on a dashboard page.
   * I should be able to see what I've answered in a clear, concise summary.
-* **Updating Profiles:** Once I've created a profile, I want to be able to update my profile if I need to make any changes.
+* **Updating Account Info:** Once I've registered, I want to be able to update my profile if I need to make any changes.
   * There should be a link in my user profile that will take me to a form for editing my information.
-* **Deleting Profiles:** If I've created a profile, I want to be able to delete my profile.
+* **Deleting Accounts:** If I've created a profile, I want to be able to delete my profie.
   * That way, I will not longer receive any matches if I am not interested in using the app anymore.
 
 ## Survey Responses
@@ -45,6 +45,7 @@ As a logged in user that's created a profile, I want to be able to select a surv
 * **Viewing Matches:** Once I get assigned matches, I can view my matches. The match list will display the user's name and their location (city, state).
 * **Updating Matches:** My matches get updated based on my survey results compared to other users' survey results.
   * If I update my survey responses or submit a new survey response, my matches compatibility with other users automatically get updated.
+* **Deleting Matches:** If I delete my account, I will no longer be matched with any other users.
 
 ## Match Search
 * As a logged in user with existing matches, I want to be able to search for users in my match list based off of name. That way, I can see how like-minded I am with my friends.
