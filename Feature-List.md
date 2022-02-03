@@ -22,7 +22,9 @@
 * Logged in users can delete their answers to a survey. 
 
 ## 5. User Matches
+* Logged in users are able to create matches with others by completing surveys.  
 * Logged in users are able to view their matches based on compatibility from survey answers. 
+* Logged in users are able to update matches by taking more surveys.  
 * Logged in users are able to decline/delete their matches. 
 
 ## 6. Search Users 
