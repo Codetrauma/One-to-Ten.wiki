@@ -1,16 +1,8 @@
 **Database Schema**
 
-![One-To-Ten Database Schema](https://i.ibb.co/M5FRtPV/One-to-Ten-4.png)
+![One-To-Ten Database Schema](https://i.ibb.co/qyRKgzK/One-to-Ten-5.png)
 
 DB diagram link: [here]
-
-## `Genders`
-
-| column name        | data type | details               |
-| ------------------ | --------- | --------------------- |
-| id                 | integer   | not null, primary key |
-| gender             | string    | not null, unique      |
-
 
 ## `Users`
 
@@ -22,33 +14,7 @@ DB diagram link: [here]
 | last_name          | string    | not null              |
 | hashed_password    | string    | not null              |
 | dob                | date      | not null              |
-| gender_id          | integer   | not null              |
-
--   gender_id references `Genders` table
-
-
-
-## `UserLocations`
-
-| column name | data type | details               |
-| ----------- | --------- | --------------------- |
-| id          | integer   | not null, primary key |
-| postal_code | string    | not null              |
-| city        | string    | not null              |
-| state       | string    |                       |
-| country     | string    | not null              |
-| latitude    | date      | not null              |
-| longitude   | string    | not null              |
-| user_id     | integer   | not null, unique      |
-
--   user_id references `Users` table
-
-
-## `Profiles`
-
-| column name   | data type | details               |
-| ------------- | --------- | --------------------- |
-| id            | integer   | not null, primary key |
+| gender             | string    | not null              |
 | biography     | string    | not null              |
 | facebook      | string    |                       |
 | instagram     | string    |                       |
@@ -56,25 +22,8 @@ DB diagram link: [here]
 | tiktok        | string    |                       |
 | twitter       | string    |                       |
 | github        | string    |                       |
-| user_id       | integer   | not null, unique      |
-
--   user_id references `Users` table
 
 
-## `Preferences`
-
-| column name       | data type | details               |
-| ----------------- | --------- | --------------------- |
-| id                | integer   | not null, primary key |
-| prefers_men       | boolean   |                       |
-| prefers_women     | boolean   |                       |
-| prefers_nonbinary | boolean   |                       |
-| max_distance      | string    | not null              |
-| min_age           | string    | not null              |
-| max_age           | string    | not null              |
-| user_id           | integer   | not null, unique      |
-
--   user_id references `Users` table
 
 ## `Matches`
 
@@ -144,5 +93,42 @@ DB diagram link: [here]
 
 -   user_id references `Users` table
 -   survey_id references `Surveys` table
+
+
+### `Bonus Models`
+
+
+## `UserLocations`
+
+| column name | data type | details               |
+| ----------- | --------- | --------------------- |
+| id          | integer   | not null, primary key |
+| postal_code | string    | not null              |
+| city        | string    | not null              |
+| state       | string    |                       |
+| country     | string    | not null              |
+| latitude    | date      | not null              |
+| longitude   | string    | not null              |
+| user_id     | integer   | not null, unique      |
+
+-   user_id references `Users` table
+
+
+
+## `Preferences`
+
+| column name       | data type | details               |
+| ----------------- | --------- | --------------------- |
+| id                | integer   | not null, primary key |
+| prefers_men       | boolean   |                       |
+| prefers_women     | boolean   |                       |
+| prefers_nonbinary | boolean   |                       |
+| max_distance      | string    | not null              |
+| min_age           | string    | not null              |
+| max_age           | string    | not null              |
+| user_id           | integer   | not null, unique      |
+
+-   user_id references `Users` table
+
 
 [here]: https://dbdiagram.io/d/61f868e985022f4ee51c0fce
