@@ -1,6 +1,6 @@
 **Database Schema**
 
-![One-To-Ten Database Schema](https://i.ibb.co/qyRKgzK/One-to-Ten-5.png)
+![One-To-Ten Database Schema](https://i.ibb.co/s65v9Q7/One-to-Ten-6.png)
 
 DB diagram link: [here]
 
