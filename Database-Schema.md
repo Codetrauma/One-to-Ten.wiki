@@ -22,8 +22,6 @@ DB diagram link: [here]
 | last_name          | string    | not null              |
 | hashed_password    | string    | not null              |
 | dob                | date      | not null              |
-| city               | string    | not null              |
-| state_abbreviation | string    | not null              |
 | gender_id          | integer   | not null              |
 
 -   gender_id references `Genders` table
@@ -105,7 +103,7 @@ DB diagram link: [here]
 | column name | data type | details               |
 | ----------- | --------- | --------------------- |
 | id          | integer   | not null, primary key |
-| weight      | integer   | not null              |
+| weight      | numeric   | not null              |
 | text        | string    | not null, unique      |
 | one_label   | string    | not null              |
 | ten_label   | string    | not null              |
