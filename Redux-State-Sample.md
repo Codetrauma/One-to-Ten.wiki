@@ -17,25 +17,16 @@
                 "email": "test@test.com",
                 "gender": "Nonbinary",
                 "dob": "01/01/2001",
-            },
-
-        },
-        allIds: [1, 2]
-    },
-    profiles: {
-        byUserId: {
-            1: {
-                "id": 1,
                 "biography": "Just a demo user.",
                 "facebook": "demouser",
                 "twitter": "demousertweets",
                 "instagram": "demouserig",
                 "snapchat": "demousersnaps",
                 "github": "demousercodes",
-                "user_id": 1,
             },
+
         },
-        allByUserIds: [1]
+        allIds: [1, 2]
     },
     surveys: {
         byId: {
