@@ -12,10 +12,13 @@ These routes utilize the Users table.
 GET /api/users
 POST /api/users
 PUT /api/users/:userId
-GET /api/users/:userId/profile **
+GET /api/users/:userId/surveys
 GET /api/users/:userId/matches
-DELETE /api/users/:userID/matches
+POST /api/users/:userId/matches *
+DELETE /api/users/:userID/matches *
 ```
+* POST route creates initial matches upon first-survey completion
+* DELETE route deletes users profile as well as matches
 
 ## /matches
 
@@ -25,10 +28,10 @@ These routes utilize the Users and Matches tables.
 
 ```
 GET /api/matches
-POST /api/matches
-PUT /api/matches/:matchId
-DELETE /api/matches/:matchId
+GET /api/matches/:userId1/:userId2
+DELETE /api/matches/:userId1/:userId2 *
 ```
+* DELETE matches upon a user blocking another user
 
 ## /surveys
 
@@ -39,11 +42,14 @@ These routes utilize the Users, Surveys, Questions, Survey Responses, and Questi
 ```
 GET /api/surveys
 GET /api/surveys/:surveyId/questions
+GET /api/surveys/:surveyId/users/:userId/responses
 GET /api/surveys/:surveyId/users/:userId
-**POST /api/surveys/:surveyId/users/:userId**
-**PUT /api/surveys/:surveyId/users/:userId**
+**POST /api/surveys/:surveyId/users/:userId/responses** **
+**PUT /api/surveys/:surveyId/users/:userId/responses**
 **DELETE /api/surveys/:surveyId/users/:userId**
 ```
+Survey Response **POST** route POSTS/PUTS to the QuestionStats, QuestionResponses, SurveyResponses, and Matches table
+Survey Response **DELETE** route also DELETEs from the QuestionStats, SurveyResponses, and QuestionResponses tables
 
 ## /questions
 
@@ -55,7 +61,11 @@ These routes utilize the Questions, Question Responses, Question Stats, and User
 
 ```
 GET /api/questions
+GET /api/questions/:questionId
+GET /api/questions/users
 GET /api/questions/:questionId/users/:userId
 GET /api/questions/:questionId/stats
 PUT /api/questions/:questionId/stats
 ```
+
+
