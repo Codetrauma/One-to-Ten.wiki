@@ -20,10 +20,10 @@ This page displays a signup form.
 ### Logged in users can view their own and other users' profiles.  
 GET `/users/:id`
 
-## `/users/:id/profile`
+## `/users/:id/edit`
 ### Logged in users can get the edit form for their profile and change their profile. 
-GET `/users/:id/profile`
-POST `/users/:id/profile`
+GET `/users/:id/edit`
+POST `/users/:id/edit`
 
 ## `/users/:id/matches`
 ### Logged in users can view their matches. 
