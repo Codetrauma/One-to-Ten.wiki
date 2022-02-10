@@ -59,7 +59,7 @@
             },
         },
     },
-    questions**: {
+    questions: {
         byId: {
             1: {
                 "id": 1,
@@ -68,6 +68,7 @@
                 "ten_label": "Love it",
                 "survey_id": 5,
                 "weight": 1,
+                "initial_response": "3"
             },
             2: {
                 "id": 2,
@@ -76,29 +77,10 @@
                 "ten_label": "YES",
                 "survey_id": 3,
                 "weight": 1,
+                "initial_response": "7"
             },
         },
     },
-    questionResponses***: {
-        byId: {
-            1: {
-                "response": 1,
-                "user_id": 1,
-                "question_id": 2,
-            },
-            2: {
-                "response": 10,
-                "user_id": 2,
-                "question_id": 2,
-            },
-            3: {
-                "response": 8,
-                "user_id": 1,
-                "question_id": 2,
-            },
-        },
-        allIds: [1, 2, 3]
-    }
     matches: {
         byUserId: {
             2: {
@@ -116,6 +98,5 @@
         },
         allMatches: [3, 2],
     },
-    
 }
 ```
