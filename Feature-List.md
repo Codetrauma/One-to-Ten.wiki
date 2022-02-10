@@ -39,9 +39,9 @@
 
 ## 8. Bonus Features
 * Match Profiles 
-* * Logged in users can view the profiles of those they have matched with.  
+    * Logged in users can view the profiles of those they have matched with.  
 
 * Search Users 
-* * Logged in users can search other users and view their compatibility score. 
+    * Logged in users can search other users and view their compatibility score. 
 
 
