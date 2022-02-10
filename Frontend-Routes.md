@@ -4,20 +4,20 @@
 This page displays a search bar, login/signup or logout buttons, navigation bar with links to navigate the site. Once logged in, the home page will show a summary of the logged in user's information. 
 * GET `/`
 
-## `/users/login`
+## `/login`
 ### Log in page
 This page displays a log in form.
-* GET `/users/login`
-* POST `/users/login`
+* GET `/login`
+* POST `/login`
 
-## `/users/signup`
+## `/sign-up`
 ### Sign up page
 This page displays a signup form.
-* GET `/users/signup`
-* POST `/users/signup`
+* GET `/sign-up`
+* POST `/sign-up`
 
 ## `/users/:id`
-### Logged in users can view their own and other users' profiles.  
+### Logged in users can view their own dashboard or other users' profiles.  
 GET `/users/:id`
 
 ## `/users/:id/edit`
@@ -27,10 +27,6 @@ POST `/users/:id/edit`
 
 ## `/users/:id/matches`
 ### Logged in users can view their matches. 
-
-## `/users/:id/surveys`
-### Logged in user can view the surveys they answered. 
-GET `/users/:id/surveys`
 
 ## `/surveys`
 ### A logged in user can view the list of surveys to take. 
