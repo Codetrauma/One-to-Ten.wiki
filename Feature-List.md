@@ -9,26 +9,26 @@
 
 ## 2. Hosting on Heroku
 
-## 3. User Profiles 
-* Logged in users can create their profiles with their information. 
-* Logged in users can view their profiles as well as profiles of other users. 
-* Logged in users can update their profile information. 
-* Logged in users can delete their profile if they no longer wish to have one. 
-
-## 4. Survey Responses
-* Logged in users can post answers to survey questions.
-* Logged in users can view their answers to survey questions. 
-* Logged in users can update/change their answers to survey questions. 
-* Logged in users can delete their answers to a survey. 
-
-## 5. User Matches
+## 3. User Matches
 * Logged in users are able to create matches with others by completing surveys.  
 * Logged in users are able to view their matches based on compatibility from survey answers. 
 * Logged in users are able to update matches by taking more surveys.  
 * Logged in users are able to decline/delete their matches. 
 
-## 6. Search Users 
-* Logged in users can search other users and view their compatibility score. 
+## 4. Question Responses
+* Logged in users can post answers to survey questions.
+* Logged in users can view their answers to survey questions. 
+* Logged in users can update/change their answers to survey questions. 
+* Logged in users can delete their answers to a survey. 
+
+## 5. User Profiles 
+* Logged in users can create their profiles with their information. 
+* Logged in users can view their profiles. 
+* Logged in users can update their profile information. 
+* Logged in users can deactivate(delete) their profile if they no longer wish to have one. 
+
+## 6. User Stats 
+* Logged in users can view and update their stats such as number of questions answered or number of matches made. 
 
 ## 7. Production README 
 * Brief explanation of our app and what it does. 
@@ -38,9 +38,10 @@
 * Discussion of challenges faced by team. 
 
 ## 8. Bonus Features
-User Preferences 
-* Logged in users can set, update, and delete their preferences. 
+* Match Profiles 
+* * Logged in users can view the profiles of those they have matched with.  
 
-User-Made Surveys 
-* Logged in users can create, edit, and delete their own surveys.
+* Search Users 
+* * Logged in users can search other users and view their compatibility score. 
+
 
