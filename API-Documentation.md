@@ -17,8 +17,8 @@ GET /api/users/:userId/matches
 POST /api/users/:userId/matches *
 DELETE /api/users/:userID/matches *
 ```
-* POST route creates initial matches upon first-survey completion
-* DELETE route deletes users profile as well as matches
+* Users **POST** route creates initial matches upon first-survey completion
+* Users **DELETE** route deletes users profile as well as matches
 
 ## /matches
 
@@ -31,7 +31,7 @@ GET /api/matches
 GET /api/matches/:userId1/:userId2
 DELETE /api/matches/:userId1/:userId2 *
 ```
-* DELETE matches upon a user blocking another user
+* Matches **DELETE** matches upon a user blocking another user
 
 ## /surveys
 
@@ -44,9 +44,9 @@ GET /api/surveys
 GET /api/surveys/:surveyId/questions
 GET /api/surveys/:surveyId/users/:userId/responses
 GET /api/surveys/:surveyId/users/:userId
-**POST /api/surveys/:surveyId/users/:userId/responses** **
-**PUT /api/surveys/:surveyId/users/:userId/responses**
-**DELETE /api/surveys/:surveyId/users/:userId**
+POST /api/surveys/:surveyId/users/:userId/responses *
+PUT /api/surveys/:surveyId/users/:userId/responses 
+DELETE /api/surveys/:surveyId/users/:userId *
 ```
 Survey Response **POST** route POSTS/PUTS to the QuestionStats, QuestionResponses, SurveyResponses, and Matches table
 Survey Response **DELETE** route also DELETEs from the QuestionStats, SurveyResponses, and QuestionResponses tables
