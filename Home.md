@@ -1,6 +1,6 @@
 # Welcome to the One-To-Ten wiki!
 
-One-To-Ten, a project inspired by [OKCupid], is a platform that allows users to take
+One-To-Ten, a project inspired by [OkCupid], is a platform that allows users to take
 surveys and match with other users based on response data.
 
 ## [Feature List]
