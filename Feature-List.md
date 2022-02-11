@@ -41,7 +41,7 @@
 * Match Profiles 
     * Logged in users can view the profiles of those they have matched with.  
 
-* Search Users 
-    * Logged in users can search other users and view their compatibility score. 
+* Match Stats 
+    * Logged in users can view their matches' profiles and see which categories they were most and least similar in. 
 
 
