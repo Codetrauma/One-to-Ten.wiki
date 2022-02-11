@@ -26,7 +26,7 @@ Routes that return an HTML page that the user can interact with
 
 ## [Redux State Sample]
 
-An example of how state is stored on the front end.
+An example of how state is stored on the frontend.
 
 [OkCupid]: https://okcupid.com
 
