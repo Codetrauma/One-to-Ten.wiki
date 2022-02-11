@@ -13,8 +13,8 @@ DB diagram link: [here]
 | first_name         | string    | not null              |
 | last_name          | string    | not null              |
 | hashed_password    | string    | not null              |
-| dob                | date      | not null              |
 | gender             | string    | not null              |
+| dob                | date      | not null              |
 | biography     | string    | not null              |
 | facebook      | string    |                       |
 | instagram     | string    |                       |
@@ -22,6 +22,7 @@ DB diagram link: [here]
 | tiktok        | string    |                       |
 | twitter       | string    |                       |
 | github        | string    |                       |
+| active        | string    |                       |
 
 
 
@@ -43,9 +44,6 @@ DB diagram link: [here]
 | ----------- | --------- | --------------------- |
 | id          | integer   | not null, primary key |
 | name        | string    | not null, unique      |
-| author_id   | string    | not null, unique      |
-
--   author_id references `Users` table
 
 ## `Questions`
 
