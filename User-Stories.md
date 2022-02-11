@@ -21,7 +21,7 @@
 * **Authenticated Users**: If I am already authenticated and logged in, if I navigate to the root of the site, I will automatically get redirected to my dashboard. 
   * If I am not authenticated already and try to access any parts of the site that are restricted to logged in users, I will be redirected to a page that asks me to log in or sign up.
 
-## Survey Responses
+## Survey & Question Responses
 As a logged in user that's created a profile, I want to be able to select a survey and reply to a few questions on that survey topic with my preferences. There should be something to denote which surveys have been completed and which have not been completed.
 
 * **Creating Responses:** I want to be able to answer questions to a survey with a numerical answer between 1-10 and submit them in a form.
@@ -53,7 +53,9 @@ As a logged in user that's created a profile, I want to be able to select a surv
   * That way, I will not longer receive any matches if I am not interested in using the app anymore.
   * I can log in again and fill out the icebreaker survey to re-activate my account and get new matches created.
 
-## Bonus Features: 
+## User Stats:
 * **User Stats**: I can see how many survey questions I've answered and how many matches I have from my dashboard.
+
+## Bonus Features: 
 * **Match Profile**: Just like how I can create a profile to share with my matches, I can also view my matches's profiles. Their profiles will include a description about themselves as well as social links, should they choose to add any. On a match's profile page, I can also see our compatibility score.
 * Match Search (Planned): As a logged in user with existing matches, I want to be able to search for users in my match list based off of name. That way, I can see how like-minded I am with my friends.
