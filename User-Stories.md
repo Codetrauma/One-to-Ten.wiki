@@ -43,7 +43,7 @@ As a logged in user that's created a profile, I want to be able to select a surv
   * My top 15 matches may change depending on my survey responses or if they change their survey responses.
 * **Deleting Matches:** My matches can be removed in two ways:
   * If I deactivate my account, I will no longer be matched with any other users and all my existing matches will be removed.
-  * From the profile page of one of my matches, I can block the match, which deleted the match from the database.
+  * From the profile page of one of my matched users, I can block the match, which deletes the match from the database.
 
 ## User Profile
 * **Creation**: My profile is attached to my user information and is automatically created when I sign up. I can later choose to add my social links and a short description about myself if I choose to do so.
