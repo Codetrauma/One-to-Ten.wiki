@@ -59,4 +59,4 @@ As a logged in user that's created a profile, I want to be able to select a surv
 
 ## Bonus Features: 
 * **Match Profile**: Just like how I can create a profile to share with my matches, I can also view my matches's profiles. Their profiles will include a description about themselves as well as social links, should they choose to add any. On a match's profile page, I can also see our compatibility score and block the match.
-* Match Search (Planned): As a logged in user with existing matches, I want to be able to search for users in my match list based off of name. That way, I can see how like-minded I am with my friends.
+* **Match Search** (Planned): As a logged in user with existing matches, I want to be able to search for users in my match list based off of name. That way, I can see how like-minded I am with my friends.
