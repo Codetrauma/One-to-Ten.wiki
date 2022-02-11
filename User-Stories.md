@@ -44,18 +44,16 @@ As a logged in user that's created a profile, I want to be able to select a surv
 * **Deleting Matches:** My matches can be removed in two ways:
   * If I deactivate my account, I will no longer be matched with any other users.
 
-## User & Match Profile
+## User Profile
 * **Creation**: My profile is attached to my user information and is automatically created when I sign up. I can later choose to add my social links and a short description about myself if I choose to do so.
 * **Viewing/Updating**: As a logged in user, I want to be able to view my current profile information by clicking a link in my dashboard. This link will take me to an editing form that has my existing data, if it exists, filled out already.
   * This way, I can share my info with my like-minded matches and have a way to get in touch with them.
   * From the editing form, I can also click to preview how my user profile looks to other users.
-  * I can also view my matches's profiles. Their profiles will include a description about themselves as well as social links, should they choose to add any. On a match's profile page, I can also see our compatibility score.
 * **Deactivation**: If my account is active, I can choose to deactivate my profile. Doing so will delete my existing matches, existing survey results, and preventing future new users from being able to get matched with me. My profile also gets removed so that my own match profile no longer exists.
   * That way, I will not longer receive any matches if I am not interested in using the app anymore.
   * I can log in again and fill out the icebreaker survey to re-activate my account and get new matches created.
 
-## Bonus Feature: User Stats
-* I can see how many survey questions I've answered and how many matches I have from my dashboard.
-
-## Bonus Feature: Match Search (Planned)
-* As a logged in user with existing matches, I want to be able to search for users in my match list based off of name. That way, I can see how like-minded I am with my friends.
+## Bonus Features: 
+* **User Stats**: I can see how many survey questions I've answered and how many matches I have from my dashboard.
+* **Match Profile**: Just like how I can create a profile to share with my matches, I can also view my matches's profiles. Their profiles will include a description about themselves as well as social links, should they choose to add any. On a match's profile page, I can also see our compatibility score.
+* Match Search (Planned): As a logged in user with existing matches, I want to be able to search for users in my match list based off of name. That way, I can see how like-minded I am with my friends.
