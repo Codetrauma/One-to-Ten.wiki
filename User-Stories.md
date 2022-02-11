@@ -43,6 +43,7 @@ As a logged in user that's created a profile, I want to be able to select a surv
   * My top 15 matches may change depending on my survey responses or if they change their survey responses.
 * **Deleting Matches:** My matches can be removed in two ways:
   * If I deactivate my account, I will no longer be matched with any other users.
+  * From the profile page of one of my matches, I can block the match, which deleted the match from the database.
 
 ## User Profile
 * **Creation**: My profile is attached to my user information and is automatically created when I sign up. I can later choose to add my social links and a short description about myself if I choose to do so.
@@ -57,5 +58,5 @@ As a logged in user that's created a profile, I want to be able to select a surv
 * **User Stats**: I can see how many survey questions I've answered and how many matches I have from my dashboard.
 
 ## Bonus Features: 
-* **Match Profile**: Just like how I can create a profile to share with my matches, I can also view my matches's profiles. Their profiles will include a description about themselves as well as social links, should they choose to add any. On a match's profile page, I can also see our compatibility score.
+* **Match Profile**: Just like how I can create a profile to share with my matches, I can also view my matches's profiles. Their profiles will include a description about themselves as well as social links, should they choose to add any. On a match's profile page, I can also see our compatibility score and block the match.
 * Match Search (Planned): As a logged in user with existing matches, I want to be able to search for users in my match list based off of name. That way, I can see how like-minded I am with my friends.
